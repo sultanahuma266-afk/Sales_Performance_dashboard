@@ -1,53 +1,61 @@
-# Sales Analytics Dashboard
+# Sales Performance Dashboard
 
 ## Project Overview
 
-This project focuses on analyzing sales data through an interactive dashboard. The dashboard provides a clear overview of business performance and helps understand important sales trends and patterns.
+This project is about analyzing sales data and presenting important business insights through an interactive Sales Performance Dashboard created using Microsoft Excel.
 
-It presents key information using charts, graphs, KPIs, and interactive filters to make data analysis easier and more meaningful.
+The dashboard helps understand sales performance, identify trends, and explore business data through visualizations and filters.
 
-## Objectives
+## Tools Used
+
+- Microsoft Excel
+- Data Cleaning
+- Data Analysis
+- Data Visualization
+- Excel Charts and Interactive Filters
+
+## Project Objectives
 
 - Analyze overall sales performance.
-- Understand revenue trends.
-- Identify top-performing products and categories.
-- Compare sales across different segments.
-- Present business insights through interactive visualizations.
-
-## Tools & Technologies
-
-- Microsoft Excel / Power BI
-- Data Cleaning and Data Transformation
-- Data Visualization
-- Data Analysis
+- Understand sales trends.
+- Identify top-performing products.
+- Compare sales performance across different categories.
+- Present useful business insights through visualizations.
 
 ## Dashboard Preview
 
-The dashboard includes visual representations of sales performance, business trends, and important metrics.
+### Dashboard Overview
 
-## Key Features
+![Dashboard Overview](dashboard_overview.png.png)
 
-- Interactive dashboard.
-- KPI cards for performance analysis.
-- Charts and graphs for data visualization.
-- Filters and slicers for interactive exploration.
-- Sales performance insights.
+### Charts and Visualizations
+
+![Dashboard Charts](dashboard_charts.png)
+
+### Dashboard Filters
+
+![Dashboard Filters](dashboard_filters.png.png)
+
+## Project Demo
+
+A short video demonstrating the dashboard and its features:
+
+[Watch Dashboard Demo](dashboard_shortview.mp4)
 
 ## Project Files
 
-- Dashboard file – Contains the completed interactive dashboard.
-- Screenshots – Visual previews of the dashboard.
-- Screen Recording – Demonstration of the dashboard.
+- `Sales_Performance_Dashboard.xlsx` – Main Excel dashboard file.
+- `Screenshots` – Dashboard screenshots and visual previews.
+- `dashboard_shortview.mp4` – Short dashboard demonstration.
 
-## Project Demonstration
+## Key Learnings
 
-A short video demonstration is included to showcase the dashboard and its features.
-
-## Learning Outcomes
-
-Through this project, I gained practical experience in data analysis, dashboard development, data visualization, and presenting business information in an understandable format.
+- Hands-on experience with Excel dashboards.
+- Understanding sales data and business performance.
+- Creating charts and visualizations.
+- Using filters to explore data.
+- Presenting data in a simple and understandable way.
 
 ## Author
 
-Created as part of my Data Analytics learning journey.# Sales_Performance_dashboard
-An interactive Sales Analytics Dashboard built using Excel/Power BI to analyze sales performance, revenue trends, product performance, and business insights through data visualization.
+Created as part of my Data Analytics learning journey.
